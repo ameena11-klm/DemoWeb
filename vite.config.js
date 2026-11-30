@@ -177,6 +177,7 @@ function geminiPlugin() {
 }
 
 export default defineConfig({
+  base: '/DemoWeb/',
   plugins: [react(), geminiPlugin()],
   server: { host: '127.0.0.1' },
 })
